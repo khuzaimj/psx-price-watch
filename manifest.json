@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "PSX Price Watch",
+  "version": "1.2.0",
+  "description": "Set a buy/sell target price on any PSX stock page and get alerted when the current price hits it.",
+  "icons": {
+    "48": "icon.png",
+    "96": "icon.png"
+  },
+  "permissions": [
+    "storage",
+    "notifications"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://dps.psx.com.pk/company/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "action": {
+    "default_title": "PSX Price Watch",
+    "default_icon": {
+      "48": "icon.png",
+      "96": "icon.png"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "psx-price-watch@local.extension",
+      "strict_min_version": "109.0"
+    }
+  }
+}

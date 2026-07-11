@@ -1,0 +1,104 @@
+#psx-price-watch-widget {
+  position: fixed;
+  top: 90px;
+  right: 16px;
+  width: 220px;
+  background: #ffffff;
+  border: 1px solid #d0d0d0;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  color: #222;
+  z-index: 2147483647;
+  overflow: hidden;
+}
+
+#psx-pw-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #0b3d2e;
+  color: #fff;
+  padding: 6px 10px;
+  cursor: grab;
+  user-select: none;
+}
+
+#psx-pw-title {
+  font-weight: bold;
+  font-size: 12.5px;
+}
+
+#psx-pw-toggle {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 4px;
+}
+
+#psx-pw-body {
+  padding: 10px;
+}
+
+#psx-pw-current {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+#psx-price-watch-widget label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 12px;
+  color: #444;
+}
+
+#psx-price-watch-widget input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 3px;
+  padding: 5px 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+#psx-pw-save {
+  width: 100%;
+  padding: 6px 0;
+  background: #0b7a3c;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  margin-top: 2px;
+}
+
+#psx-pw-save:hover {
+  background: #095f2f;
+}
+
+#psx-pw-status {
+  margin-top: 8px;
+  font-size: 12px;
+  min-height: 16px;
+}
+
+#psx-pw-status.buy {
+  color: #0b7a3c;
+  font-weight: bold;
+}
+
+#psx-pw-status.sell {
+  color: #b02525;
+  font-weight: bold;
+}
+
+#psx-pw-status.neutral {
+  color: #666;
+}
